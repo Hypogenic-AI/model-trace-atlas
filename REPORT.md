@@ -64,4 +64,4 @@ Only five model labels were shared in the cross-benchmark comparison. Four of fi
 
 ## Scope
 
-This release covers public coding benchmarks. No gated incident traces or run-level records are included. Safety evaluation is handled separately. Results from coding tasks alone do not establish a safety effect.
+This release covers public coding benchmarks. No gated incident traces or run-level records are included. See the separate [aggregate safety evaluation](SAFETY.md). Results from coding tasks alone do not establish a safety effect.
