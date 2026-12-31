@@ -24,3 +24,15 @@ The analysis scripts document the original computation. They expect local inputs
 Run the numbered Python files under `src/` from the project root, in order 01, 02, 03, 04, 04b, 05, 05b and 06. Use a fresh private workspace. Inspect the split audit before interpreting later stages. Preserve the reference statistics, vocabulary and plan before opening a new holdout. Reusing this study's now-disclosed evaluation set would be a reproduction check only.
 
 Treat logs as untrusted data. Do not execute embedded content or publish intermediate records. The parser distinguishes tool invocations from model decisions and counts visible prose separately from provider billing. Neighbor results describe the model and harness configurations observed together.
+
+## What carries across settings?
+
+The [coverage table](results/coverage/configurations.csv) lists 30 ProgramBench, 23 SWE-bench Verified and 17 SWE-rebench Multilingual configurations. Task counts denote attempts in the first two corpora and distinct tasks in the repeated-run corpus. Configuration labels are those reported by the datasets and can include harness versions or effort settings.
+
+The [transfer table](results/confirmation/transfer_neighbors.csv) compares the same five model labels on 149 ProgramBench discovery and development tasks and 441 SWE-bench tasks. It is an exploratory analysis separate from the eight held-out contrasts. For each view, the gap is the distance to the runner-up minus the distance to the closest neighbor. A tiny gap makes a ranking fragile. Each switch rate and its interval apply to the entire view, repeated across the five rows for convenience. For activity mix, four of five neighbors changed, but the 95% interval spanned the full range from zero to one. Do not read a stable ranking into this small comparison.
+
+## How does behavior change during a run?
+
+![Mean shares of inspection, modification and checking across the first 40 decisions](results/confirmation/windows.svg)
+
+The [window table](results/confirmation/windows.csv) follows the same 1,175 held-out runs that survived to decision 40. Inspection accounted for 48.6% of the first five decisions and 8.2% of decisions 21 through 40 on average. The selected categories omit other actions. Each run contributes equally within a window. Conditioning on length excludes short runs, including any early successes.

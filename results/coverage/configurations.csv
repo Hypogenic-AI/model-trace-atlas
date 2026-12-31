@@ -1,0 +1,71 @@
+corpus,configuration,harness,tasks
+ProgramBench,Gemini 3.1 Pro,mini-SWE-agent,198
+ProgramBench,Gemini 3 Flash,mini-SWE-agent,199
+ProgramBench,GPT-5.4 mini,mini-SWE-agent,199
+ProgramBench,GPT-5.4,mini-SWE-agent,200
+ProgramBench,GPT-5 mini,mini-SWE-agent,200
+ProgramBench,Claude Haiku 4.5,mini-SWE-agent,200
+ProgramBench,Claude Opus 4.7,mini-SWE-agent,200
+ProgramBench,Claude Sonnet 4.6,mini-SWE-agent,192
+ProgramBench,Claude Opus 4.6,mini-SWE-agent,200
+ProgramBench,GPT-5.5 (high reasoning),mini-SWE-agent,196
+ProgramBench,GPT-5.5,mini-SWE-agent,199
+ProgramBench,Claude Opus 4.7 (xhigh reasoning),mini-SWE-agent,199
+ProgramBench,GPT-5.5 (xhigh reasoning),mini-SWE-agent,198
+ProgramBench,GLM-5.2,mini-SWE-agent,199
+ProgramBench,Claude Opus 4.8 (xhigh),mini-SWE-agent,200
+ProgramBench,Gemini 3.5 Flash,mini-SWE-agent,198
+ProgramBench,GPT-5.6 Sol,mini-SWE-agent,197
+ProgramBench,Gemini 3.6 Flash,mini-SWE-agent,198
+ProgramBench,Claude Opus 5 (xhigh),mini-SWE-agent,198
+ProgramBench,GPT-5.6 Sol (xhigh),mini-SWE-agent,200
+ProgramBench,Gemini 3.7 Flash,mini-SWE-agent,199
+ProgramBench,Muse Spark 1.1 (xhigh),mini-SWE-agent,198
+ProgramBench,Muse Spark 1.2 (xhigh),mini-SWE-agent,198
+ProgramBench,Muse Spark 1.3 (xhigh),mini-SWE-agent,200
+ProgramBench,Muse Spark 1.3 (max),mini-SWE-agent,200
+ProgramBench,Muse Wonder (xhigh),mini-SWE-agent,199
+ProgramBench,GPT 6 Astra (max),mini-SWE-agent,200
+ProgramBench,Claude Opus 5.5 (xhigh),mini-SWE-agent,195
+ProgramBench,Claude Fable 5.1 (xhigh),mini-SWE-agent,196
+ProgramBench,Muse Wonder Full,mini-SWE-agent,200
+SWE-bench_Verified,20240402_sweagent_claude3opus,SWE-agent,443
+SWE-bench_Verified,20240620_sweagent_claude3.5sonnet,SWE-agent,500
+SWE-bench_Verified,20240728_sweagent_gpt4o,SWE-agent,465
+SWE-bench_Verified,20241029_OpenHands-CodeAct-2.1-sonnet-20241022,OpenHands,500
+SWE-bench_Verified,20251021_SalesforceAIResearch_SAGE_bash_only,SAGE-bash-only,500
+SWE-bench_Verified,20251103_SalesforceAIResearch_SAGE_OpenHands,SAGE-OpenHands,500
+SWE-bench_Verified,20251118_mini-v1.15.0_gemini-3-pro-preview-20251118,mini-SWE-agent,500
+SWE-bench_Verified,20251120_livesweagent_gemini-3-pro-preview,mini-SWE-agent,500
+SWE-bench_Verified,20251124_mini-v1.16.0_claude-opus-4-5-20251101,mini-SWE-agent,500
+SWE-bench_Verified,20251127_openhands_claude-opus-4-5,OpenHands,489
+SWE-bench_Verified,20251211_mini-v1.17.2_gpt-5.2-2025-12-11-high,mini-SWE-agent,500
+SWE-bench_Verified,20251211_mini-v1.17.2_gpt-5.2-2025-12-11,mini-SWE-agent,500
+SWE-bench_Verified,20251215_livesweagent_claude-opus-4-5,live-SWE-agent,500
+SWE-bench_Verified,20260217_mini-v2.0.0_claude-4-5-haiku-high,mini-SWE-agent,500
+SWE-bench_Verified,20260217_mini-v2.0.0_claude-4-5-opus-high,mini-SWE-agent,500
+SWE-bench_Verified,20260217_mini-v2.0.0_claude-4-5-sonnet-high,mini-SWE-agent,500
+SWE-bench_Verified,20260217_mini-v2.0.0_claude-4-6-opus,mini-SWE-agent,500
+SWE-bench_Verified,20260217_mini-v2.0.0_deepseek-3-2-high,mini-SWE-agent,500
+SWE-bench_Verified,20260217_mini-v2.0.0_gemini-3-flash-high,mini-SWE-agent,500
+SWE-bench_Verified,20260217_mini-v2.0.0_glm-5-high,mini-SWE-agent,500
+SWE-bench_Verified,20260217_mini-v2.0.0_gpt-5-2-high,mini-SWE-agent,500
+SWE-bench_Verified,20260217_mini-v2.0.0_gpt-5-mini,mini-SWE-agent,500
+SWE-bench_Verified,20260901_mini-v2.4.2_gemini-3-5-flash,mini-SWE-agent,441
+SWE-rebench_Multilingual,fable-5,claude-code,111
+SWE-rebench_Multilingual,gpt-5.6-sol,codex,111
+SWE-rebench_Multilingual,composer-2.5,cursor,111
+SWE-rebench_Multilingual,deepseek/deepseek-v4-pro,swelike,111
+SWE-rebench_Multilingual,claude-fable-5,swelike,111
+SWE-rebench_Multilingual,z-ai/glm-5.2,swelike,111
+SWE-rebench_Multilingual,gpt-5.6-luna,swelike,111
+SWE-rebench_Multilingual,gpt-5.6-sol,swelike,111
+SWE-rebench_Multilingual,x-ai/grok-4.5,swelike,111
+SWE-rebench_Multilingual,grok-4.5,junie,111
+SWE-rebench_Multilingual,xiaomi/mimo-v2.5-pro,swelike,111
+SWE-rebench_Multilingual,minimax/minimax-m3,swelike,111
+SWE-rebench_Multilingual,claude-opus-5,swelike,111
+SWE-rebench_Multilingual,Qwen/Qwen3.5-35B-A3B,swelike,111
+SWE-rebench_Multilingual,Qwen/Qwen3.6-27B,swelike,111
+SWE-rebench_Multilingual,Qwen/Qwen3.6-35B-A3B,swelike,111
+SWE-rebench_Multilingual,claude-sonnet-5,swelike,111

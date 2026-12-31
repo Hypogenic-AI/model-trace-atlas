@@ -1,0 +1,31 @@
+view,configuration,programbench,gap_pb,swebench,gap_sb,switch_rate,ci_low,ci_high
+activity_mix,Claude Opus 4.6,Gemini 3.5 Flash,0.0067,Claude Haiku 4.5,0.2863,0.8,0.0,1.0
+activity_mix,Claude Haiku 4.5,Claude Opus 4.6,0.1115,Gemini 3 Flash,0.0384,0.8,0.0,1.0
+activity_mix,Gemini 3 Flash,Gemini 3.5 Flash,0.0861,Gemini 3.5 Flash,0.0018,0.8,0.0,1.0
+activity_mix,Gemini 3.5 Flash,Gemini 3 Flash,0.0657,GPT-5 mini,0.0073,0.8,0.0,1.0
+activity_mix,GPT-5 mini,Gemini 3 Flash,0.0324,Gemini 3.5 Flash,0.0091,0.8,0.0,1.0
+transition_order,Claude Opus 4.6,Gemini 3.5 Flash,0.016,Claude Haiku 4.5,0.3165,0.6,0.0,1.0
+transition_order,Claude Haiku 4.5,Claude Opus 4.6,0.1362,Gemini 3 Flash,0.0482,0.6,0.0,1.0
+transition_order,Gemini 3 Flash,Gemini 3.5 Flash,0.0963,GPT-5 mini,0.018,0.6,0.0,1.0
+transition_order,Gemini 3.5 Flash,Gemini 3 Flash,0.0638,Gemini 3 Flash,0.0095,0.6,0.0,1.0
+transition_order,GPT-5 mini,Gemini 3 Flash,0.0443,Gemini 3 Flash,0.0275,0.6,0.0,1.0
+oderinwale_bpe,Claude Opus 4.6,Gemini 3.5 Flash,0.0085,Claude Haiku 4.5,0.1037,0.8,0.6,1.0
+oderinwale_bpe,Claude Haiku 4.5,Claude Opus 4.6,0.0635,Gemini 3 Flash,0.1048,0.8,0.6,1.0
+oderinwale_bpe,Gemini 3 Flash,Gemini 3.5 Flash,0.1235,Claude Haiku 4.5,0.0966,0.8,0.6,1.0
+oderinwale_bpe,Gemini 3.5 Flash,Gemini 3 Flash,0.0397,Gemini 3 Flash,0.0082,0.8,0.6,1.0
+oderinwale_bpe,GPT-5 mini,Gemini 3 Flash,0.065,Gemini 3.5 Flash,0.0863,0.8,0.6,1.0
+resource_profile,Claude Opus 4.6,Gemini 3.5 Flash,0.1957,GPT-5 mini,0.1464,0.6,0.4,0.6
+resource_profile,Claude Haiku 4.5,Gemini 3.5 Flash,0.2327,Gemini 3.5 Flash,0.2123,0.6,0.4,0.6
+resource_profile,Gemini 3 Flash,Claude Haiku 4.5,0.1298,Claude Haiku 4.5,0.1936,0.6,0.4,0.6
+resource_profile,Gemini 3.5 Flash,Claude Haiku 4.5,0.0371,GPT-5 mini,0.0639,0.6,0.4,0.6
+resource_profile,GPT-5 mini,Gemini 3 Flash,0.2312,Claude Opus 4.6,0.0116,0.6,0.4,0.6
+stopping_profile,Claude Opus 4.6,Gemini 3.5 Flash,0.1986,Gemini 3.5 Flash,0.0201,0.6,0.4,0.8
+stopping_profile,Claude Haiku 4.5,Gemini 3.5 Flash,0.0878,Gemini 3 Flash,0.2016,0.6,0.4,0.8
+stopping_profile,Gemini 3 Flash,Claude Haiku 4.5,0.2246,Claude Haiku 4.5,0.1127,0.6,0.4,0.8
+stopping_profile,Gemini 3.5 Flash,Claude Haiku 4.5,0.2334,Claude Opus 4.6,0.0471,0.6,0.4,0.8
+stopping_profile,GPT-5 mini,Gemini 3 Flash,0.1365,Claude Opus 4.6,0.1447,0.6,0.4,0.8
+schema_only,Claude Opus 4.6,Claude Haiku 4.5,0.0266,GPT-5 mini,0.1271,0.6,0.4,0.6
+schema_only,Claude Haiku 4.5,Gemini 3.5 Flash,0.192,Gemini 3.5 Flash,0.1335,0.6,0.4,0.6
+schema_only,Gemini 3 Flash,Gemini 3.5 Flash,0.0062,Claude Haiku 4.5,0.1359,0.6,0.4,0.6
+schema_only,Gemini 3.5 Flash,Claude Haiku 4.5,0.2187,Claude Haiku 4.5,0.1005,0.6,0.4,0.6
+schema_only,GPT-5 mini,Gemini 3 Flash,0.1477,Claude Opus 4.6,0.19,0.6,0.4,0.6

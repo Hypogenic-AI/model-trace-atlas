@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 390" role="img"><title>Inspection, modification and checking across decision windows</title><rect width="850" height="390" fill="#f9f8f3"/><g font-family="sans-serif" fill="#1c3444">
+<text x="36" y="40" font-size="26" text-anchor="start" fill="#1c3444">How the activity mix changes over a run</text>
+<text x="36" y="68" font-size="16" text-anchor="start" fill="#1c3444">ProgramBench   /   1,175 runs with at least 40 decisions   /   selected activities</text>
+<text x="190" y="344" font-size="15" text-anchor="middle" fill="#1c3444">[0,5)</text>
+<text x="368" y="344" font-size="15" text-anchor="middle" fill="#1c3444">[5,10)</text>
+<text x="546" y="344" font-size="15" text-anchor="middle" fill="#1c3444">[10,20)</text>
+<text x="724" y="344" font-size="15" text-anchor="middle" fill="#1c3444">[20,40)</text>
+<text x="75" y="315.0" font-size="14" text-anchor="end" fill="#1c3444">0%</text>
+<path d="M90 310.0H783" stroke="#c4cece"/>
+<text x="75" y="248.0" font-size="14" text-anchor="end" fill="#1c3444">20%</text>
+<path d="M90 243.0H783" stroke="#c4cece"/>
+<text x="75" y="181.0" font-size="14" text-anchor="end" fill="#1c3444">40%</text>
+<path d="M90 176.0H783" stroke="#c4cece"/>
+<text x="75" y="114.0" font-size="14" text-anchor="end" fill="#1c3444">60%</text>
+<path d="M90 109.0H783" stroke="#c4cece"/>
+<text x="190" y="100" font-size="17" text-anchor="middle" fill="#08625c">Inspect</text>
+<rect x="123" y="147.1565" width="36" height="162.8435" rx="2" fill="#08625c"/>
+<text x="141" y="140.1565" font-size="13" text-anchor="middle" fill="#08625c">48.6</text>
+<rect x="301" y="249.097" width="36" height="60.903" rx="2" fill="#08625c"/>
+<text x="319" y="242.097" font-size="13" text-anchor="middle" fill="#08625c">18.2</text>
+<rect x="479" y="273.1165" width="36" height="36.8835" rx="2" fill="#08625c"/>
+<text x="497" y="266.1165" font-size="13" text-anchor="middle" fill="#08625c">11.0</text>
+<rect x="657" y="282.5635" width="36" height="27.4365" rx="2" fill="#08625c"/>
+<text x="675" y="275.5635" font-size="13" text-anchor="middle" fill="#08625c">8.2</text>
+<text x="368" y="100" font-size="17" text-anchor="middle" fill="#b04622">Modify</text>
+<rect x="172" y="272.58050000000003" width="36" height="37.4195" rx="2" fill="#b04622"/>
+<text x="190" y="265.58050000000003" font-size="13" text-anchor="middle" fill="#b04622">11.2</text>
+<rect x="350" y="191.678" width="36" height="118.322" rx="2" fill="#b04622"/>
+<text x="368" y="184.678" font-size="13" text-anchor="middle" fill="#b04622">35.3</text>
+<rect x="528" y="160.925" width="36" height="149.075" rx="2" fill="#b04622"/>
+<text x="546" y="153.925" font-size="13" text-anchor="middle" fill="#b04622">44.5</text>
+<rect x="706" y="138.7815" width="36" height="171.2185" rx="2" fill="#b04622"/>
+<text x="724" y="131.7815" font-size="13" text-anchor="middle" fill="#b04622">51.1</text>
+<text x="546" y="100" font-size="17" text-anchor="middle" fill="#45418c">Check</text>
+<rect x="221" y="253.72" width="36" height="56.28" rx="2" fill="#45418c"/>
+<text x="239" y="246.72" font-size="13" text-anchor="middle" fill="#45418c">16.8</text>
+<rect x="399" y="236.56799999999998" width="36" height="73.432" rx="2" fill="#45418c"/>
+<text x="417" y="229.56799999999998" font-size="13" text-anchor="middle" fill="#45418c">21.9</text>
+<rect x="577" y="253.318" width="36" height="56.681999999999995" rx="2" fill="#45418c"/>
+<text x="595" y="246.318" font-size="13" text-anchor="middle" fill="#45418c">16.9</text>
+<rect x="755" y="265.0765" width="36" height="44.9235" rx="2" fill="#45418c"/>
+<text x="773" y="258.0765" font-size="13" text-anchor="middle" fill="#45418c">13.4</text>
+<text x="430" y="376" font-size="15" text-anchor="middle" fill="#1c3444">Decision window, indexed from zero</text>
+</g></svg>
