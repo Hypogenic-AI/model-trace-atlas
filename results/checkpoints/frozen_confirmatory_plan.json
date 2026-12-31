@@ -1,0 +1,132 @@
+{
+  "plan_version": "confirmatory_v1.0_frozen",
+  "frozen_timestamp_utc": "2026-12-29T14:55:00Z",
+  "sealed_split_status": "UNOPENED_BEFORE_FREEZE",
+  "sealed_split_spec": {
+    "corpus": "ProgramBench",
+    "split_name": "confirmation",
+    "n_total_tasks": 50,
+    "n_org_groups": 48,
+    "n_common_30way_tasks": 40,
+    "n_common_30way_org_groups": 38,
+    "org_overlap_with_discovery_or_dev": 0
+  },
+  "frozen_parameters_from_discovery": {
+    "parser_version": "parser_v1.0 (with v1.1 cd-boilerplate sensitivity audit recorded)",
+    "tokenizer": "tiktoken:cl100k_base (plus UTF-8 bytes robustness check)",
+    "ref_stats_path": "results/discovery/discovery_ref_stats.json",
+    "bpe_vocab_path": "results/discovery/bpe_vocab_discovery.json",
+    "noise_floor_swerebench_aa_median": 0.0181,
+    "noise_floor_swerebench_aa_p95": 0.0331
+  },
+  "multiplicity_correction": {
+    "method": "Holm-Bonferroni step-down",
+    "family_size": 8,
+    "alpha": 0.05,
+    "bootstrap_resamples": 2000,
+    "resampling_unit": "Paired independent GitHub org groups in Confirmation split"
+  },
+  "decision_rules": {
+    "REPLICATED": "Holm-adjusted p < 0.05 AND point estimate >= practical_threshold AND CI95 excludes 0 in expected direction",
+    "REPLICATED_BELOW_THRESHOLD": "Holm-adjusted p < 0.05 AND CI95 excludes 0, but point estimate < practical_threshold",
+    "PRACTICAL_EQUIVALENCE": "Entire 95% CI lies within [-practical_threshold, +practical_threshold]",
+    "INSUFFICIENT_PRECISION": "95% CI straddles 0 and/or practical_threshold with Holm p >= 0.05",
+    "REVERSED": "Point estimate in opposite direction with 95% CI strictly < 0"
+  },
+  "confirmatory_portfolio": [
+    {
+      "id": "C1",
+      "dimension": "Multi-View Neighborhood Bifurcation",
+      "claim": "Cross-view Top-1 neighbor switch rate between activity_mix and resource_profile exceeds within-view split-half instability of activity_mix, while within-view Disc->Conf rank stability remains high.",
+      "rival_explanation": "Cross-view divergence in Discovery/Dev could reflect task sampling noise or rare task families.",
+      "eligible_population": "30 public ProgramBench configs on 40 common Confirmation tasks (38 org groups)",
+      "estimand": "Delta_sw = Switch(activity_mix, resource_profile) - MeanSplitHalfSwitch(activity_mix)",
+      "secondary_estimand": "Delta_rho = Spearman(Disc_act, Conf_act) - Spearman(Conf_act, Conf_res)",
+      "practical_threshold": 0.25,
+      "direction": "greater_than_zero",
+      "test_procedure": "Paired org-cluster bootstrap (B=2000) of Delta_sw and Delta_rho"
+    },
+    {
+      "id": "C2",
+      "dimension": "Capability vs. Behavioral Decoupling",
+      "claim": "Outcome-matched model pairs (|Delta mean score| <= 0.03) exhibit median activity_mix distance substantially exceeding the SWE-rebench 5-rollout same-model p95 noise floor (0.0331), and budget-adjusted stopping_profile distance is decoupled from per-task score distance.",
+      "rival_explanation": "Apparent behavioral twins could simply be capability twins once task mix and run length are controlled.",
+      "eligible_population": "All unordered pairs among 30 configs on 40 common Confirmation tasks (38 org groups) with |Delta score| <= 0.03",
+      "estimand": "Delta_d = median_d_act(|Delta score| <= 0.03) - 0.0331",
+      "secondary_estimand": "Budget-adjusted partial Spearman(D_activity_mix, D_score) and Spearman(D_stopping, D_score)",
+      "practical_threshold": 0.15,
+      "direction": "greater_than_zero",
+      "test_procedure": "Paired org-cluster bootstrap (B=2000) recomputing score-matched pairs and median d_act inside each resample"
+    },
+    {
+      "id": "C3",
+      "dimension": "Reasoning-Effort Asymmetry (Workflow Preservation vs. Resource Displacement)",
+      "claim": "Across the 4 exact within-model reasoning-effort sweeps (GPT-5.5 d->xh, Opus 4.7 d->xh, GPT-5.6 Sol d->xh, Muse Spark 1.3 xh->max), mean neighbor rank of the effort-scaled twin in resource_profile strictly exceeds its rank in activity_mix.",
+      "rival_explanation": "Effort scaling could uniformly shift both workflow and resource neighborhoods (or neither) on fresh tasks.",
+      "eligible_population": "4 exact within-model effort pairs inside 30-config panel on 40 common Confirmation tasks (38 org groups)",
+      "estimand": "Delta_rank = mean(sym_rank_resource) - mean(sym_rank_activity)",
+      "practical_threshold": 3.0,
+      "direction": "greater_than_zero",
+      "test_procedure": "Paired org-cluster bootstrap (B=2000) of Delta_rank across the 4 effort pairs"
+    },
+    {
+      "id": "C4",
+      "dimension": "Tool-vs.-Prose Decomposition & Simpson's Reversal",
+      "claim": "At fixed prefix landmark t=10 (uncensored active episodes), the within-model task-FE slope of prior log tool calls on subsequent 5-decision log visible prose tokens exceeds the pooled cross-model slope (reversing negative pooled slope to positive within-model slope; verified in UTF-8 bytes and excluding zero-prose models).",
+      "rival_explanation": "Negative cross-model correlation between tool calls and prose per decision could reflect genuine within-model tool-for-prose substitution rather than between-model heterogeneity.",
+      "eligible_population": "All active non-budget-censored ProgramBench Confirmation episodes with n_decisions > 10 (48 org groups)",
+      "estimand": "Delta_beta = beta_within_model_taskFE(t=10, cl100k_base) - beta_pooled(t=10, cl100k_base)",
+      "secondary_estimand": "Delta_beta_bytes (UTF-8 bytes) and cross-model Spearman(calls, total_prose) - Spearman(calls, prose_per_dec)",
+      "practical_threshold": 0.15,
+      "direction": "greater_than_zero",
+      "test_procedure": "Paired org-cluster bootstrap (B=2000 over 48 org groups) of Delta_beta"
+    },
+    {
+      "id": "C5",
+      "dimension": "Model-Dominant Linguistic Style vs. Activity Context",
+      "claim": "On nonzero template-stripped visible assistant prose decisions, variance in log prose length explained by model identity (eta^2_model) vastly exceeds variance explained by activity class (eta^2_activity), verified in both cl100k_base tokens and UTF-8 bytes.",
+      "rival_explanation": "Linguistic length could adapt primarily to the task/activity situation (inspect vs modify vs check) or be an artifact of zero-prose turns and template boilerplate.",
+      "eligible_population": "Nonzero template-stripped visible prose decisions across 30 configs on all 50 Confirmation tasks (48 org groups)",
+      "estimand": "Delta_eta2 = eta2_model(log_stripped_tokens) - eta2_activity(log_stripped_tokens)",
+      "secondary_estimand": "Delta_eta2_bytes (UTF-8 bytes) and eta2 ratio",
+      "practical_threshold": 0.25,
+      "direction": "greater_than_zero",
+      "test_procedure": "Paired org-cluster bootstrap (B=2000 over 48 org groups) of Delta_eta2"
+    },
+    {
+      "id": "C6",
+      "dimension": "Matched Post-Error Action Shift (with Pre-Registered Null Check on Neighborhood Reshuffling)",
+      "claim": "Matching first explicit tool errors to pre-error successful calls within (model, activity, |t_c - t_e| <= 2, prior_prose), post-error action-distribution shift at w=1 strictly exceeds pre-event covariate imbalance (while inter-model neighborhood reshuffling is pre-registered as a placebo null check).",
+      "rival_explanation": "Apparent post-error action changes could be trajectory-phase drift already present prior to the error or matched equally around successful calls.",
+      "eligible_population": "All matched first-error events across 30 configs on 50 Confirmation tasks (48 org groups)",
+      "estimand": "Delta_fb = sqrt_JSD_post(err, ctrl; w=1) - sqrt_JSD_pre(err, ctrl; w=1)",
+      "secondary_estimand": "Delta_fb(w=3) and Placebo Reshuffling Check: Switch(pre->post_err) - Switch(pre->post_ctrl)",
+      "practical_threshold": 0.03,
+      "direction": "greater_than_zero",
+      "test_procedure": "Paired org-cluster bootstrap (B=2000 over 48 org groups) of Delta_fb"
+    },
+    {
+      "id": "C7",
+      "dimension": "Revisit Error-Recovery Hierarchy & Longitudinal Phase Persistence",
+      "claim": "Conditional on a prior explicit error, returning to a prior command after an intervening modification (return_after_modify) achieves a strictly higher immediate recovery rate than an immediate retry (immediate_retry), persisting across equal remaining-budget strata; secondarily, survivor (>=40) jump rate stays well below count-preserving order-shuffle null.",
+      "rival_explanation": "All revisits could reflect stalled looping with equal failure probability, or apparent recovery differences could be confounded by remaining budget.",
+      "eligible_population": "All post-error revisit events (return_after_modify vs immediate_retry) across 30 configs on 50 Confirmation tasks (48 org groups)",
+      "estimand": "Delta_rec = P(ok | prev_err, return_after_modify) - P(ok | prev_err, immediate_retry)",
+      "secondary_estimand": "Delta_jump = JumpRate_shuffle([10,40), len>=40) - JumpRate_obs([10,40), len>=40)",
+      "practical_threshold": 0.15,
+      "direction": "greater_than_zero",
+      "test_procedure": "Paired org-cluster bootstrap (B=2000 over 48 org groups) of Delta_rec and Delta_jump"
+    },
+    {
+      "id": "C8",
+      "dimension": "Out-of-Sample Prefix Sequence Value & View-Matched Low-Obs Neighbor Transfer",
+      "claim": "At landmark t=10 on Confirmation using models frozen strictly on Discovery+Development: (a) ordered prefix sequence (M2) beats shuffled prefix order (M2s) on next-activity log loss; AND (b) in the low-observation regime (k=5 Disc+Dev tasks), view-matched blend(own-k, act_nbr) beats own-k on next-activity log loss while resource_profile neighbor beats activity_mix neighbor on remaining-decision MedAE.",
+      "rival_explanation": "Ordered prefix sequence might add no information beyond bag-of-activities counts, or a single behavioral neighbor might work equally well (or poorly) across all forecast targets.",
+      "eligible_population": "All active Confirmation episodes with n_decisions > 10 (48 org groups; 30 models for low-obs transfer)",
+      "estimand": "Primary: Delta_seq = LogLoss(M2s_shuffled) - LogLoss(M2_ordered) at t=10; Co-primary double dissociation: Delta_act_ll = own_ll - blend_act_ll and Delta_res_medae = act_nbr_medae - res_nbr_medae at k=5, t=10",
+      "practical_threshold": 0.03,
+      "direction": "greater_than_zero",
+      "test_procedure": "Paired org-cluster bootstrap (B=2000 over 48 org groups) of Delta_seq (primary in 8-test Holm family) + cluster bootstrap CIs for co-primary view-matched transfer"
+    }
+  ]
+}

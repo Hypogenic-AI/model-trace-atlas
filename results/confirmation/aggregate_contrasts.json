@@ -1,0 +1,125 @@
+{
+  "confirmation_status": "OPENED_ONCE_SEALED_COMPLETE",
+  "plan_version": "confirmatory_v1.0_frozen",
+  "n_models": 30,
+  "n_common_tasks": 40,
+  "n_common_orgs": 38,
+  "n_total_tasks": 50,
+  "n_total_orgs": 48,
+  "n_boot": 2000,
+  "confirmatory_portfolio_results": [
+    {
+      "id": "C1",
+      "description": "Multi-View Neighborhood Bifurcation (Switch_act_res - SplitHalf_act)",
+      "estimate": 0.465,
+      "ci95": [
+        0.365,
+        0.4983
+      ],
+      "practical_threshold": 0.25,
+      "p_raw_boot": 0.0005,
+      "p_holm": 0.004,
+      "verdict": "REPLICATED",
+      "details": {
+        "sw_act_res": 0.9,
+        "split_half_act": 0.435,
+        "delta_rho_within_minus_cross": 0.765,
+        "delta_rho_ci95": [
+          0.6973,
+          0.7851
+        ]
+      }
+    },
+    {
+      "id": "C2",
+      "description": "Capability vs. Behavior Decoupling (Median d_act[score-matched] - AA_p95)",
+      "estimate": 0.2834,
+      "ci95": [
+        0.2139,
+        0.3351
+      ],
+      "practical_threshold": 0.15,
+      "p_raw_boot": 0.0005,
+      "p_holm": 0.004,
+      "verdict": "REPLICATED"
+    },
+    {
+      "id": "C3",
+      "description": "Reasoning-Effort Asymmetry (MeanSymRank_res - MeanSymRank_act)",
+      "estimate": 7.625,
+      "ci95": [
+        5.875,
+        8.25
+      ],
+      "practical_threshold": 3.0,
+      "p_raw_boot": 0.0005,
+      "p_holm": 0.004,
+      "verdict": "REPLICATED"
+    },
+    {
+      "id": "C4",
+      "description": "Tool-vs.-Prose Simpson's Reversal at t=10 (beta_withinFE - beta_pooled)",
+      "estimate": 0.4445,
+      "ci95": [
+        0.1029,
+        0.7849
+      ],
+      "practical_threshold": 0.15,
+      "p_raw_boot": 0.004,
+      "p_holm": 0.008,
+      "verdict": "REPLICATED"
+    },
+    {
+      "id": "C5",
+      "description": "Model-Dominant Linguistic Style (eta2_model - eta2_act, nonzero stripped)",
+      "estimate": 0.4241,
+      "ci95": [
+        0.4098,
+        0.4438
+      ],
+      "practical_threshold": 0.25,
+      "p_raw_boot": 0.0005,
+      "p_holm": 0.004,
+      "verdict": "REPLICATED"
+    },
+    {
+      "id": "C6",
+      "description": "Matched Post-Error Action Shift at w=1 (JSD_post - JSD_pre)",
+      "estimate": 0.0368,
+      "ci95": [
+        -0.0045,
+        0.0781
+      ],
+      "practical_threshold": 0.03,
+      "p_raw_boot": 0.04448,
+      "p_holm": 0.04448,
+      "verdict": "INSUFFICIENT_PRECISION"
+    },
+    {
+      "id": "C7",
+      "description": "Revisit Error-Recovery Hierarchy (P_ok[ret_mod] - P_ok[imm_retry])",
+      "estimate": 0.257,
+      "ci95": [
+        0.2173,
+        0.2948
+      ],
+      "practical_threshold": 0.15,
+      "p_raw_boot": 0.0005,
+      "p_holm": 0.004,
+      "verdict": "REPLICATED"
+    },
+    {
+      "id": "C8",
+      "description": "Prefix Ordered-Sequence Value at t=10 (LL_M2s_shuf - LL_M2_ord) + View-Matched Transfer",
+      "estimate": 0.0744,
+      "ci95": [
+        0.0477,
+        0.0992
+      ],
+      "practical_threshold": 0.03,
+      "p_raw_boot": 0.0005,
+      "p_holm": 0.004,
+      "verdict": "REPLICATED"
+    }
+  ]
+}

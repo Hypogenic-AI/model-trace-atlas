@@ -1,0 +1,45 @@
+{
+  "version": "v1.0",
+  "decision_unit": "One assistant model request/turn; unordered parallel tool calls within a single request are aggregated into batch_size and per-activity counts while preserving primary_activity.",
+  "activities": {
+    "inspect": 0,
+    "modify": 1,
+    "check": 2,
+    "build_env": 3,
+    "git_vcs": 4,
+    "finish": 5,
+    "prose_only": 6,
+    "other": 7,
+    "unknown": 8
+  },
+  "oderinwale_atoms": {
+    "search_repo": 0,
+    "read_file": 1,
+    "edit": 2,
+    "create_file": 3,
+    "delete_file": 4,
+    "run_test": 5,
+    "submit": 6,
+    "think": 7,
+    "error": 8,
+    "other": 9
+  },
+  "revisit_types": {
+    "0": "first_visit",
+    "1": "immediate_retry (same opaque sig as t-1)",
+    "2": "return_after_modify (seen before with intervening modify)",
+    "3": "return_after_explore (seen before without intervening modify)"
+  },
+  "tool_error_codes": {
+    "1": "explicit nonzero returncode or documented tool error",
+    "0": "explicit zero returncode / ok",
+    "-1": "missing or unknown telemetry"
+  },
+  "check_outcomes": {
+    "1": "explicit passing test/verification check",
+    "-1": "explicit failing test/verification check",
+    "0": "not a check or unknown"
+  },
+  "prose_accounting": "Pinned tiktoken cl100k_base over permitted visible assistant prose ONLY (hidden reasoning excluded); UTF-8 bytes and template-stripped counts stored separately; provider token/cost usage stored separately with -1/NaN for missing telemetry.",
+  "generic_shell_limitation": "mini-SWE-agent, live-SWE-agent, and SAGE-bash-only expose a single generic bash tool; activity labels are derived conservatively from shell command heads only, and tool-schema-only observables (decisions, batch size, return status, prose tokens) are analyzed alongside."
+}
