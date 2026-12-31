@@ -1,0 +1,181 @@
+configuration,view,closest,second,gap,selection_frequency
+Gemini 3.1 Pro,activity_mix,Gemini 3 Flash,Gemini 3.5 Flash,0.048141,0.992
+Gemini 3.1 Pro,transition_order,Gemini 3 Flash,Gemini 3.5 Flash,0.070556,1.0
+Gemini 3.1 Pro,oderinwale_bpe,Gemini 3 Flash,Gemini 3.5 Flash,0.073947,1.0
+Gemini 3.1 Pro,resource_profile,Gemini 3 Flash,Claude Opus 4.7 (xhigh reasoning),0.247015,1.0
+Gemini 3.1 Pro,stopping_profile,Gemini 3 Flash,GPT-5.5 (xhigh reasoning),0.054048,0.698
+Gemini 3.1 Pro,schema_only,Gemini 3 Flash,Claude Opus 4.7 (xhigh reasoning),0.20893,1.0
+Gemini 3 Flash,activity_mix,Gemini 3.1 Pro,Gemini 3.5 Flash,0.049963,0.987
+Gemini 3 Flash,transition_order,Gemini 3.1 Pro,Gemini 3.5 Flash,0.070973,0.999
+Gemini 3 Flash,oderinwale_bpe,Gemini 3.1 Pro,Gemini 3.5 Flash,0.046143,0.98
+Gemini 3 Flash,resource_profile,Gemini 3.1 Pro,Claude Opus 4.7,0.296115,0.998
+Gemini 3 Flash,stopping_profile,GPT-5.5 (xhigh reasoning),Gemini 3.1 Pro,0.041741,0.632
+Gemini 3 Flash,schema_only,Gemini 3.1 Pro,Claude Opus 4.7 (xhigh reasoning),0.171808,0.992
+GPT-5.4,activity_mix,GPT-5.6 Sol,Claude Opus 4.8 (xhigh),0.021414,0.636
+GPT-5.4,transition_order,Claude Opus 4.8 (xhigh),Claude Opus 4.7,0.006707,0.506
+GPT-5.4,oderinwale_bpe,GPT-5.6 Sol,GPT-5.6 Sol (xhigh),0.029383,0.698
+GPT-5.4,resource_profile,GPT-5.4 mini,GPT-5.6 Sol,0.390845,1.0
+GPT-5.4,stopping_profile,GPT-5 mini,GPT-5.5,0.0,0.652
+GPT-5.4,schema_only,GPT-5.4 mini,GPT-5.6 Sol,0.369081,1.0
+GPT-5.4 mini,activity_mix,GPT-5.5,GPT-5.5 (high reasoning),0.050812,0.997
+GPT-5.4 mini,transition_order,GPT-5.5,GPT-5.5 (high reasoning),0.010855,0.688
+GPT-5.4 mini,oderinwale_bpe,GPT-5 mini,Gemini 3 Flash,0.039017,0.985
+GPT-5.4 mini,resource_profile,GPT-5.4,GPT-5.6 Sol,0.439527,1.0
+GPT-5.4 mini,stopping_profile,GPT-5.4,GPT-5 mini,0.0,0.993
+GPT-5.4 mini,schema_only,GPT-5.4,GPT-5.6 Sol,0.385974,1.0
+GPT-5 mini,activity_mix,GPT-5.4 mini,Gemini 3 Flash,0.053411,1.0
+GPT-5 mini,transition_order,GPT-5.4 mini,Gemini 3 Flash,0.001782,0.393
+GPT-5 mini,oderinwale_bpe,GPT-5.4 mini,Gemini 3 Flash,0.015855,0.656
+GPT-5 mini,resource_profile,GPT-5.5,GPT-5.4 mini,0.300036,1.0
+GPT-5 mini,stopping_profile,GPT-5.4,GPT-5.5,0.0,0.652
+GPT-5 mini,schema_only,GPT-5.5,GPT-5.5 (high reasoning),0.241911,1.0
+Claude Haiku 4.5,activity_mix,Claude Opus 4.7,Claude Opus 4.6,0.02041,0.638
+Claude Haiku 4.5,transition_order,Claude Opus 4.7,Claude Opus 4.7 (xhigh reasoning),0.023191,0.65
+Claude Haiku 4.5,oderinwale_bpe,Claude Opus 4.6,Claude Opus 4.7,0.02975,0.985
+Claude Haiku 4.5,resource_profile,Claude Opus 4.7,Claude Opus 4.8 (xhigh),0.002699,0.547
+Claude Haiku 4.5,stopping_profile,Gemini 3.7 Flash,Claude Opus 4.8 (xhigh),0.029488,0.568
+Claude Haiku 4.5,schema_only,Claude Opus 4.8 (xhigh),Gemini 3.7 Flash,0.034407,0.918
+Claude Opus 4.7,activity_mix,Claude Opus 4.7 (xhigh reasoning),Claude Haiku 4.5,0.113529,1.0
+Claude Opus 4.7,transition_order,Claude Opus 4.7 (xhigh reasoning),Claude Opus 4.6,0.142265,1.0
+Claude Opus 4.7,oderinwale_bpe,Claude Opus 4.7 (xhigh reasoning),Claude Opus 4.6,0.059366,1.0
+Claude Opus 4.7,resource_profile,Claude Haiku 4.5,GPT-5.5 (xhigh reasoning),0.015227,0.631
+Claude Opus 4.7,stopping_profile,Gemini 3 Flash,Gemini 3.1 Pro,0.016921,0.397
+Claude Opus 4.7,schema_only,Claude Haiku 4.5,GPT-5.5 (xhigh reasoning),0.03379,0.666
+Claude Sonnet 4.6,activity_mix,Claude Opus 4.6,Gemini 3.6 Flash,0.034148,0.973
+Claude Sonnet 4.6,transition_order,Claude Opus 4.6,Gemini 3.6 Flash,0.04483,0.98
+Claude Sonnet 4.6,oderinwale_bpe,Claude Opus 4.6,Gemini 3.7 Flash,0.000246,0.684
+Claude Sonnet 4.6,resource_profile,Claude Opus 5 (xhigh),Claude Opus 5.5 (xhigh),0.005703,0.555
+Claude Sonnet 4.6,stopping_profile,Muse Wonder (xhigh),Muse Spark 1.3 (max),0.072027,0.944
+Claude Sonnet 4.6,schema_only,Muse Wonder Full,Muse Spark 1.3 (max),0.050495,0.92
+Claude Opus 4.6,activity_mix,Claude Sonnet 4.6,Claude Opus 4.7 (xhigh reasoning),0.056855,0.978
+Claude Opus 4.6,transition_order,Claude Sonnet 4.6,Claude Opus 4.7 (xhigh reasoning),0.06189,0.98
+Claude Opus 4.6,oderinwale_bpe,Claude Opus 4.7 (xhigh reasoning),Claude Opus 4.7,0.01323,0.833
+Claude Opus 4.6,resource_profile,GLM-5.2,Gemini 3.7 Flash,0.044862,0.911
+Claude Opus 4.6,stopping_profile,Muse Spark 1.3 (xhigh),GLM-5.2,0.026463,0.587
+Claude Opus 4.6,schema_only,GLM-5.2,Muse Wonder Full,0.033446,0.651
+GPT-5.5,activity_mix,GPT-5.5 (high reasoning),GPT-5.5 (xhigh reasoning),0.010451,0.737
+GPT-5.5,transition_order,GPT-5.5 (high reasoning),GPT-5.5 (xhigh reasoning),0.011702,0.742
+GPT-5.5,oderinwale_bpe,GPT-5.5 (high reasoning),GPT-5.5 (xhigh reasoning),0.051993,1.0
+GPT-5.5,resource_profile,GPT-5 mini,GPT-5.5 (high reasoning),0.023364,0.755
+GPT-5.5,stopping_profile,GPT-5.4,GPT-5 mini,0.0,0.652
+GPT-5.5,schema_only,GPT-5 mini,GPT-5.5 (high reasoning),0.01178,0.637
+GPT-5.5 (high reasoning),activity_mix,GPT-5.5 (xhigh reasoning),GPT-5.5,0.039497,0.899
+GPT-5.5 (high reasoning),transition_order,GPT-5.5 (xhigh reasoning),GPT-5.5,0.061567,0.974
+GPT-5.5 (high reasoning),oderinwale_bpe,GPT-5.5 (xhigh reasoning),GPT-5.5,0.05461,0.998
+GPT-5.5 (high reasoning),resource_profile,GPT-5.5 (xhigh reasoning),Claude Opus 4.7,0.024082,0.779
+GPT-5.5 (high reasoning),stopping_profile,GPT-5.6 Sol (xhigh),GPT-5.4 mini,0.263882,0.995
+GPT-5.5 (high reasoning),schema_only,GPT 6 Astra (max),GPT-5.5 (xhigh reasoning),0.082781,0.983
+Claude Opus 4.7 (xhigh reasoning),activity_mix,Claude Opus 4.7,Claude Opus 4.6,0.101122,0.996
+Claude Opus 4.7 (xhigh reasoning),transition_order,Claude Opus 4.7,Claude Opus 4.6,0.120309,0.998
+Claude Opus 4.7 (xhigh reasoning),oderinwale_bpe,Claude Opus 4.7,Claude Opus 4.6,0.046136,0.965
+Claude Opus 4.7 (xhigh reasoning),resource_profile,Gemini 3.6 Flash,Claude Fable 5.1 (xhigh),0.042771,0.677
+Claude Opus 4.7 (xhigh reasoning),stopping_profile,Muse Spark 1.2 (xhigh),Gemini 3.5 Flash,0.115731,0.865
+Claude Opus 4.7 (xhigh reasoning),schema_only,Gemini 3.6 Flash,Muse Spark 1.2 (xhigh),0.007428,0.424
+GPT-5.5 (xhigh reasoning),activity_mix,GPT-5.5 (high reasoning),Muse Spark 1.1 (xhigh),0.046937,0.931
+GPT-5.5 (xhigh reasoning),transition_order,GPT-5.5 (high reasoning),Muse Spark 1.1 (xhigh),0.068634,0.974
+GPT-5.5 (xhigh reasoning),oderinwale_bpe,GPT-5.5 (high reasoning),Muse Spark 1.3 (xhigh),0.083508,0.997
+GPT-5.5 (xhigh reasoning),resource_profile,Claude Opus 4.7,Claude Opus 4.8 (xhigh),0.063813,0.991
+GPT-5.5 (xhigh reasoning),stopping_profile,Gemini 3 Flash,Gemini 3.1 Pro,0.09579,0.913
+GPT-5.5 (xhigh reasoning),schema_only,GPT 6 Astra (max),Claude Opus 4.7,0.001801,0.521
+GLM-5.2,activity_mix,Claude Opus 4.8 (xhigh),Claude Opus 5.5 (xhigh),0.063236,0.998
+GLM-5.2,transition_order,Claude Opus 4.8 (xhigh),Claude Fable 5.1 (xhigh),0.078294,0.999
+GLM-5.2,oderinwale_bpe,Claude Opus 4.8 (xhigh),Claude Opus 5 (xhigh),0.046159,0.989
+GLM-5.2,resource_profile,Claude Opus 4.6,Gemini 3.5 Flash,0.109319,0.998
+GLM-5.2,stopping_profile,Muse Spark 1.3 (xhigh),Muse Spark 1.1 (xhigh),0.074781,0.75
+GLM-5.2,schema_only,Claude Opus 4.8 (xhigh),Claude Opus 4.6,0.022552,0.636
+Claude Opus 4.8 (xhigh),activity_mix,GLM-5.2,Claude Fable 5.1 (xhigh),0.06881,0.996
+Claude Opus 4.8 (xhigh),transition_order,GLM-5.2,Claude Opus 5 (xhigh),0.073145,0.99
+Claude Opus 4.8 (xhigh),oderinwale_bpe,GLM-5.2,Claude Fable 5.1 (xhigh),0.049111,0.995
+Claude Opus 4.8 (xhigh),resource_profile,Gemini 3.5 Flash,Claude Haiku 4.5,0.106822,1.0
+Claude Opus 4.8 (xhigh),stopping_profile,Gemini 3.7 Flash,Gemini 3.6 Flash,0.034413,0.388
+Claude Opus 4.8 (xhigh),schema_only,Claude Haiku 4.5,Gemini 3.7 Flash,0.070153,0.983
+Gemini 3.5 Flash,activity_mix,Gemini 3.1 Pro,Gemini 3 Flash,0.001822,0.434
+Gemini 3.5 Flash,transition_order,Gemini 3.6 Flash,Claude Sonnet 4.6,0.007665,0.425
+Gemini 3.5 Flash,oderinwale_bpe,Gemini 3.6 Flash,Gemini 3 Flash,0.027359,0.921
+Gemini 3.5 Flash,resource_profile,Claude Opus 4.8 (xhigh),Claude Haiku 4.5,0.14877,1.0
+Gemini 3.5 Flash,stopping_profile,Muse Spark 1.1 (xhigh),Muse Spark 1.2 (xhigh),0.015994,0.374
+Gemini 3.5 Flash,schema_only,Claude Haiku 4.5,Claude Opus 4.8 (xhigh),0.001719,0.522
+GPT-5.6 Sol,activity_mix,GPT-5.6 Sol (xhigh),GPT-5.5,0.080215,0.997
+GPT-5.6 Sol,transition_order,GPT-5.6 Sol (xhigh),Muse Spark 1.2 (xhigh),0.105286,0.996
+GPT-5.6 Sol,oderinwale_bpe,GPT-5.6 Sol (xhigh),GPT-5.5,0.071024,0.997
+GPT-5.6 Sol,resource_profile,GPT-5.5,GPT-5.6 Sol (xhigh),0.049465,0.865
+GPT-5.6 Sol,stopping_profile,GPT-5.4,GPT-5 mini,0.0,0.652
+GPT-5.6 Sol,schema_only,GPT-5.5,GPT-5.6 Sol (xhigh),0.0049,0.659
+Gemini 3.6 Flash,activity_mix,Gemini 3.7 Flash,Gemini 3.5 Flash,0.06501,0.997
+Gemini 3.6 Flash,transition_order,Gemini 3.7 Flash,Gemini 3.5 Flash,0.078123,0.999
+Gemini 3.6 Flash,oderinwale_bpe,Gemini 3.7 Flash,Gemini 3.5 Flash,0.022443,0.871
+Gemini 3.6 Flash,resource_profile,Claude Opus 4.7 (xhigh reasoning),Claude Fable 5.1 (xhigh),0.11244,0.959
+Gemini 3.6 Flash,stopping_profile,Claude Opus 4.8 (xhigh),Gemini 3.5 Flash,0.04682,0.75
+Gemini 3.6 Flash,schema_only,Claude Opus 4.7 (xhigh reasoning),Muse Spark 1.2 (xhigh),0.229112,1.0
+Claude Opus 5 (xhigh),activity_mix,Claude Fable 5.1 (xhigh),Claude Opus 5.5 (xhigh),0.055642,0.991
+Claude Opus 5 (xhigh),transition_order,Claude Fable 5.1 (xhigh),Claude Opus 5.5 (xhigh),0.045058,0.959
+Claude Opus 5 (xhigh),oderinwale_bpe,Claude Fable 5.1 (xhigh),Claude Opus 5.5 (xhigh),0.054818,0.984
+Claude Opus 5 (xhigh),resource_profile,Muse Spark 1.3 (xhigh),Muse Spark 1.1 (xhigh),0.079119,0.987
+Claude Opus 5 (xhigh),stopping_profile,Claude Fable 5.1 (xhigh),Claude Opus 5.5 (xhigh),0.018012,0.564
+Claude Opus 5 (xhigh),schema_only,Claude Fable 5.1 (xhigh),Claude Opus 5.5 (xhigh),0.006994,0.38
+GPT-5.6 Sol (xhigh),activity_mix,GPT-5.6 Sol,Muse Spark 1.2 (xhigh),0.072766,0.99
+GPT-5.6 Sol (xhigh),transition_order,GPT-5.6 Sol,Muse Wonder (xhigh),0.056647,0.953
+GPT-5.6 Sol (xhigh),oderinwale_bpe,GPT-5.6 Sol,GPT-5.5 (xhigh reasoning),0.030022,0.689
+GPT-5.6 Sol (xhigh),resource_profile,GPT-5.6 Sol,GPT-5.5 (xhigh reasoning),0.084516,0.972
+GPT-5.6 Sol (xhigh),stopping_profile,GPT-5.5 (high reasoning),GPT-5.4 mini,0.210089,0.987
+GPT-5.6 Sol (xhigh),schema_only,GPT-5.6 Sol,GPT-5.5 (high reasoning),0.054745,0.905
+Gemini 3.7 Flash,activity_mix,Gemini 3.6 Flash,Claude Sonnet 4.6,0.08567,1.0
+Gemini 3.7 Flash,transition_order,Gemini 3.6 Flash,Claude Sonnet 4.6,0.107009,1.0
+Gemini 3.7 Flash,oderinwale_bpe,Gemini 3.6 Flash,Claude Sonnet 4.6,0.055601,0.997
+Gemini 3.7 Flash,resource_profile,Claude Opus 4.8 (xhigh),Claude Opus 4.6,0.054829,0.987
+Gemini 3.7 Flash,stopping_profile,Claude Opus 4.8 (xhigh),Claude Haiku 4.5,0.039449,0.617
+Gemini 3.7 Flash,schema_only,Claude Haiku 4.5,Claude Opus 4.8 (xhigh),0.035746,0.714
+Muse Spark 1.1 (xhigh),activity_mix,Muse Spark 1.3 (max),Muse Spark 1.3 (xhigh),0.000548,0.48
+Muse Spark 1.1 (xhigh),transition_order,Muse Spark 1.3 (max),Muse Spark 1.3 (xhigh),0.005201,0.55
+Muse Spark 1.1 (xhigh),oderinwale_bpe,Muse Spark 1.3 (max),Muse Wonder Full,0.001375,0.436
+Muse Spark 1.1 (xhigh),resource_profile,Muse Spark 1.3 (xhigh),Muse Spark 1.2 (xhigh),0.016191,0.731
+Muse Spark 1.1 (xhigh),stopping_profile,Gemini 3.5 Flash,Muse Spark 1.2 (xhigh),0.03743,0.62
+Muse Spark 1.1 (xhigh),schema_only,Muse Spark 1.2 (xhigh),Muse Spark 1.3 (xhigh),0.053684,0.945
+Muse Spark 1.2 (xhigh),activity_mix,Muse Spark 1.1 (xhigh),Muse Spark 1.3 (max),0.012633,0.857
+Muse Spark 1.2 (xhigh),transition_order,Muse Spark 1.1 (xhigh),Muse Spark 1.3 (max),0.026684,0.954
+Muse Spark 1.2 (xhigh),oderinwale_bpe,Muse Spark 1.1 (xhigh),Muse Wonder Full,0.055562,0.998
+Muse Spark 1.2 (xhigh),resource_profile,Muse Spark 1.1 (xhigh),Muse Spark 1.3 (xhigh),0.103718,0.999
+Muse Spark 1.2 (xhigh),stopping_profile,Claude Opus 4.7 (xhigh reasoning),Gemini 3.5 Flash,0.071198,0.643
+Muse Spark 1.2 (xhigh),schema_only,Muse Spark 1.1 (xhigh),Gemini 3.7 Flash,0.033815,0.727
+Muse Spark 1.3 (xhigh),activity_mix,Muse Spark 1.3 (max),Muse Spark 1.1 (xhigh),0.016753,0.771
+Muse Spark 1.3 (xhigh),transition_order,Muse Spark 1.3 (max),Muse Spark 1.1 (xhigh),0.040583,0.969
+Muse Spark 1.3 (xhigh),oderinwale_bpe,Muse Spark 1.3 (max),Muse Wonder (xhigh),0.111979,1.0
+Muse Spark 1.3 (xhigh),resource_profile,Muse Spark 1.1 (xhigh),Claude Opus 5 (xhigh),0.008835,0.753
+Muse Spark 1.3 (xhigh),stopping_profile,GLM-5.2,Muse Spark 1.3 (max),0.092837,0.907
+Muse Spark 1.3 (xhigh),schema_only,Muse Spark 1.3 (max),Muse Spark 1.1 (xhigh),0.027965,0.759
+Muse Spark 1.3 (max),activity_mix,Muse Spark 1.3 (xhigh),Muse Spark 1.1 (xhigh),0.016204,0.609
+Muse Spark 1.3 (max),transition_order,Muse Spark 1.3 (xhigh),Muse Wonder Full,0.030605,0.798
+Muse Spark 1.3 (max),oderinwale_bpe,Muse Spark 1.3 (xhigh),Muse Wonder (xhigh),0.082307,1.0
+Muse Spark 1.3 (max),resource_profile,Muse Wonder Full,Muse Spark 1.3 (xhigh),0.038878,0.817
+Muse Spark 1.3 (max),stopping_profile,Muse Wonder (xhigh),Muse Wonder Full,0.018462,0.527
+Muse Spark 1.3 (max),schema_only,Muse Spark 1.3 (xhigh),Muse Wonder Full,0.047524,0.717
+Muse Wonder (xhigh),activity_mix,Muse Wonder Full,Muse Spark 1.3 (max),0.024547,0.941
+Muse Wonder (xhigh),transition_order,Muse Wonder Full,Muse Spark 1.3 (max),0.03339,0.97
+Muse Wonder (xhigh),oderinwale_bpe,Muse Wonder Full,Muse Spark 1.3 (max),0.052911,1.0
+Muse Wonder (xhigh),resource_profile,Claude Opus 5.5 (xhigh),Claude Fable 5.1 (xhigh),0.05092,0.786
+Muse Wonder (xhigh),stopping_profile,Muse Spark 1.3 (max),Claude Sonnet 4.6,0.003541,0.417
+Muse Wonder (xhigh),schema_only,Claude Sonnet 4.6,Gemini 3.6 Flash,0.005469,0.326
+GPT 6 Astra (max),activity_mix,Muse Wonder (xhigh),Muse Wonder Full,0.000776,0.456
+GPT 6 Astra (max),transition_order,Muse Wonder Full,Muse Wonder (xhigh),0.011344,0.607
+GPT 6 Astra (max),oderinwale_bpe,Muse Wonder Full,Muse Wonder (xhigh),0.011195,0.794
+GPT 6 Astra (max),resource_profile,GPT-5.5 (xhigh reasoning),GPT-5.5 (high reasoning),0.071003,1.0
+GPT 6 Astra (max),stopping_profile,Gemini 3 Flash,GPT-5.5 (xhigh reasoning),0.013235,0.371
+GPT 6 Astra (max),schema_only,GPT-5.5 (xhigh reasoning),GPT-5.5 (high reasoning),0.027952,0.829
+Claude Opus 5.5 (xhigh),activity_mix,Claude Fable 5.1 (xhigh),Claude Opus 5 (xhigh),0.004957,0.55
+Claude Opus 5.5 (xhigh),transition_order,Claude Fable 5.1 (xhigh),Claude Opus 5 (xhigh),0.001222,0.42
+Claude Opus 5.5 (xhigh),oderinwale_bpe,Claude Fable 5.1 (xhigh),Claude Opus 5 (xhigh),0.03067,0.978
+Claude Opus 5.5 (xhigh),resource_profile,Claude Fable 5.1 (xhigh),Muse Spark 1.3 (xhigh),0.058165,0.839
+Claude Opus 5.5 (xhigh),stopping_profile,Claude Fable 5.1 (xhigh),Muse Wonder Full,0.1111,0.825
+Claude Opus 5.5 (xhigh),schema_only,Claude Opus 5 (xhigh),Claude Fable 5.1 (xhigh),0.004548,0.387
+Claude Fable 5.1 (xhigh),activity_mix,Claude Opus 5 (xhigh),Claude Opus 5.5 (xhigh),0.050685,0.971
+Claude Fable 5.1 (xhigh),transition_order,Claude Opus 5 (xhigh),Claude Opus 5.5 (xhigh),0.043836,0.981
+Claude Fable 5.1 (xhigh),oderinwale_bpe,Claude Opus 5 (xhigh),Claude Opus 5.5 (xhigh),0.024149,0.853
+Claude Fable 5.1 (xhigh),resource_profile,Claude Opus 5.5 (xhigh),Claude Opus 5 (xhigh),0.090024,0.954
+Claude Fable 5.1 (xhigh),stopping_profile,Claude Opus 5.5 (xhigh),Claude Opus 5 (xhigh),0.103057,0.85
+Claude Fable 5.1 (xhigh),schema_only,Claude Opus 5 (xhigh),Claude Opus 5.5 (xhigh),0.011543,0.351
+Muse Wonder Full,activity_mix,Muse Wonder (xhigh),Muse Spark 1.3 (max),0.009901,0.746
+Muse Wonder Full,transition_order,Muse Wonder (xhigh),Muse Spark 1.3 (max),0.016392,0.827
+Muse Wonder Full,oderinwale_bpe,Muse Wonder (xhigh),Muse Spark 1.1 (xhigh),0.068969,1.0
+Muse Wonder Full,resource_profile,Muse Spark 1.3 (max),Muse Spark 1.2 (xhigh),0.20962,1.0
+Muse Wonder Full,stopping_profile,Muse Spark 1.3 (max),Muse Wonder (xhigh),0.028734,0.549
+Muse Wonder Full,schema_only,Muse Spark 1.3 (max),Claude Sonnet 4.6,0.017212,0.613
