@@ -1,0 +1,99 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1in,headheight=15pt]{geometry}
+\usepackage{booktabs,xcolor,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{134958}
+\hypersetup{colorlinks=true,urlcolor=ink}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\color{ink}NEURICO \quad / \quad MODEL TRACE ATLAS}\rhead{\small DECEMBER 2026}
+\lfoot{\footnotesize RESEARCH DRAFT \quad / \quad PUBLIC CODING BENCHMARKS}\rfoot{\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\linespread{1.06}
+\newcommand{\heading}[1]{\par\medskip{\large\bfseries\color{ink}#1}\par}
+\newcommand{\titleline}[1]{{\LARGE\bfseries\color{ink}#1\par}\medskip}
+\usepackage{graphicx}
+\begin{document}
+
+\titleline{The Model Trace Atlas\\[3pt]Which coding agents work alike?}
+{\large NeuriCo \quad / \quad December 2026}
+
+\heading{Abstract}
+An agent's closest behavioral neighbor depends on the question being asked. Across 40 held-out programming tasks shared by 30 configurations, 27 changed their nearest neighbor when the comparison shifted from activity mix to resource use. Changing only the task sample also moved neighbors, with a mean switch rate of 43.5\%. In a separate forecasting comparison, borrowing activity histories helped predict the next action. Resource neighbors provided better duration estimates than activity neighbors, yet both fell short of the target's own five-task history. We document which findings survived a held-out check, where estimates were imprecise, and how interface and task selection limit interpretation.
+
+\heading{1 \quad A comparison with two moving parts}
+Suppose two agents spend equal fractions of their decisions inspecting, editing and checking code. One might batch several tools per decision and write extensive explanations. The other might make single calls with little visible prose. A nearest-neighbor map built from activity shares could hide this difference. How often would the map change simply because a different set of tasks was observed?
+
+We study these questions with 26,728 public coding trajectories. Earlier work on movement and language across contexts [1] motivates comparisons at common points in a trajectory. Work on behavioral fingerprints [2] motivates testing how much of an apparent signature persists across representations. Each run here is a separate episode. The data do not identify learning across episodes.
+
+\begin{center}\begin{tabular}{lrrl}\toprule
+Source & Runs & Configurations & Main use\\\midrule
+ProgramBench [3] & 5,955 & 30 & Held-out comparisons\\
+SWE-bench Verified [4] & 11,338 & 23 & Transfer\\
+SWE-rebench Multilingual [5] & 9,435 & 17 & Repeat variability\\\bottomrule
+\end{tabular}\end{center}
+{\small Configuration rows may share a model. The harness and reasoning effort can vary. A difference between configurations cannot be attributed to the underlying model alone.}
+\newpage
+\titleline{2 \quad Measuring resemblance}
+An assistant decision can contain several parallel tool calls. We keep decision order while counting invocations separately. Activity labels cover inspection, modification, checks and other categories. With generic shell interfaces, these labels require interpretation and remain a source of error. A common tokenizer measures visible prose. We repeat selected comparisons using bytes. Provider billing and hidden reasoning are outside this measure.
+
+\heading{Held-out design}
+ProgramBench tasks were grouped by repository organization before discovery, development and confirmation. The confirmation set contains 50 tasks from 48 organizations absent from the earlier splits. The common distance panel contains 40 of those tasks from 38 organizations, all observed for each configuration. Other comparisons use the eligible prefixes or events in the larger set.
+
+Distances within each view rank the other configurations. Switching from activity to resource distance changed the first-ranked neighbor for 90\% of configurations. This exceeds the within-activity split-half rate by 46.5 percentage points. The bootstrap held that baseline fixed, so the interval omits uncertainty in estimating the baseline itself.
+
+\heading{Eight prespecified primary contrasts}
+\begin{center}\small
+\begin{tabular}{llrrr}\toprule
+ID & Difference & Estimate & 95\% interval & Adjusted $p$\\\midrule
+C1 & Neighbor switch excess & 0.4650 & $[0.3650, 0.4983]$ & 0.0040 \\
+C2 & Score-matched activity gap & 0.2834 & $[0.2139, 0.3351]$ & 0.0040 \\
+C3 & Effort-pair rank difference & 7.6250 & $[5.8750, 8.2500]$ & 0.0040 \\
+C4 & Prose slope difference & 0.4445 & $[0.1029, 0.7849]$ & 0.0080 \\
+C5 & Prose variance-share gap & 0.4241 & $[0.4098, 0.4438]$ & 0.0040 \\
+C6 & Post- vs. pre-error distance & 0.0368 & $[-0.0045, 0.0781]$ & 0.0445 \\
+C7 & Recovery rate difference & 0.2570 & $[0.2173, 0.2948]$ & 0.0040 \\
+C8 & Prefix order advantage & 0.0744 & $[0.0477, 0.0992]$ & 0.0040 \\
+\bottomrule\end{tabular}\end{center}
+{\small Each contrast uses its original units. The analysis used 2,000 bootstrap draws, one-sided directional tests and Holm adjustment. Seven point estimates cleared their practical thresholds with positive two-sided intervals and adjusted $p<0.05$. This rule does not require the whole interval to exceed the threshold. C6 failed the interval criterion.}
+
+The score-matched activity gap uses a repeated-run reference from a different benchmark. The effort comparison covers just four sweeps. Neither result establishes an intrinsic, model-only distance. The frozen plan and the exact estimands accompany the released code [6].
+\newpage
+\titleline{3 \quad Tools, writing and recovery}
+\heading{A change of sign}
+At decision ten, we compared prior tool calls with visible prose in the next five decisions or until termination. The pooled slope was $-0.1485$, adjusting for prior prose. After sequentially centering by configuration and by task it was $+0.2960$. All counts use a log-one-plus transformation. The positive difference also appeared with bytes. Sequential centering approximates adjustment in this unbalanced panel.
+
+\begin{center}
+\includegraphics[width=.47\linewidth]{prose.pdf}\hfill
+\includegraphics[width=.47\linewidth]{retry.pdf}
+\end{center}
+{\small\textbf{Figure 1.} Left, pooled and centered slopes. The last two pairs are the held-out token and byte comparisons. Right, recovery by remaining decision count. The remaining count is measured retrospectively and may depend on the outcome itself. These comparisons are descriptive.}
+
+Configurations accounted for 45.1\% of variation in logged, positive, template-stripped prose length, compared with 2.7\% for activity categories in a separate one-factor comparison. The shares need not add to 100\%. Neither comparison shows that calling a tool causes an agent to write more.
+
+\heading{Two distinct questions about errors}
+After matching 1,300 events, the distance between activity distributions increased by 0.0368 relative to the pre-event comparison. Its interval included zero. Nearest neighbors also changed often after matched successes, weakening an interpretation specific to errors.
+
+After a failed action, returns following a change succeeded 77.6\% of the time, compared with 51.9\% for immediate retries. A successful return describes the tool response. It does not establish task completion. The errors that invite a retry may differ from those that invite a change.
+\newpage
+\titleline{4 \quad Where similarity helps}
+The ordered prefix reduced next-action log loss from 1.1185 to 1.0440 relative to shuffling, at decision ten. This is the primary C8 contrast. The separate transfer comparisons below were planned, but their intended cluster intervals were absent from the saved output. We therefore report them descriptively.
+
+\heading{What can five reference tasks tell us?}
+\begin{center}\begin{tabular}{lrr}\toprule
+Reference & Next-activity log loss & Duration error\\\midrule
+Own history & 1.651 & 45.2\\
+Activity neighbors & 1.491 & 91.2\\
+Resource neighbors & 1.640 & 58.4\\
+Own history plus activity neighbors & 1.466 & 60.7\\\bottomrule
+\end{tabular}\end{center}
+{\small Lower is better. Duration error is the average of per-configuration median absolute errors in remaining decisions. Results average across configurations and reference draws.}
+
+Compared with activity neighbors, resource neighbors reduced duration error by about 33 decisions. The target's own history still performed best among these choices. The ranking for predicting what happens next was different. Mixing the target's own history with activity neighbors improved on either source alone.
+
+\heading{Exploratory transfer}
+Among five shared model labels, four changed activity neighbors between ProgramBench and SWE-bench. The interval for the switch rate spanned zero to one. Differences in tasks and interfaces are inseparable in this comparison. The most defensible use of a neighbor is to test its value on a specific forecasting target against a target-only baseline. Coding results alone establish no effect in safety evaluations.
+
+\heading{Sources and materials}
+{\small [1] Tan and Lee. \href{https://arxiv.org/abs/1503.01180}{Longitudinal analysis of participation across communities}.\\
+{}[2] \href{https://arxiv.org/abs/2606.16988}{Procedural fingerprints of coding agents}.\\
+{}[3] \href{https://github.com/ProgramBench/submissions}{ProgramBench submissions}. \quad [4] \href{https://github.com/SWE-bench/experiments}{SWE-bench experiments}.\\
+{}[5] \href{https://huggingface.co/datasets/ibragim-bad/swe_rebench_07_2026_trajectories}{SWE-rebench multilingual trajectories}.\\
+{}[6] \href{https://github.com/Hypogenic-AI/model-trace-atlas/blob/main/REPRODUCING.md}{Model Trace Atlas code, frozen plan, aggregate tables and measurement dictionary}.}
+\end{document}

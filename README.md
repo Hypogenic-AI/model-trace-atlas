@@ -1,6 +1,6 @@
 # The Model Trace Atlas — Which agents work alike, and when does the resemblance disappear?
 
-[Read the results](REPORT.md) · [Reproduce the analysis](REPRODUCING.md) · [Aggregate contrasts](results/confirmation/aggregate_contrasts.json) · [Components](results/confirmation/components.json)
+[Paper (PDF)](paper_draft/main.pdf) · [Read the results](REPORT.md) · [Reproduce the analysis](REPRODUCING.md) · [Aggregate contrasts](results/confirmation/aggregate_contrasts.json) · [Components](results/confirmation/components.json)
 
 ## Original study brief
 
