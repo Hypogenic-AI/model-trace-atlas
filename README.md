@@ -1,5 +1,9 @@
 # The Model Trace Atlas — Which agents work alike, and when does the resemblance disappear?
 
+[Read the results](REPORT.md) · [Reproduce the analysis](REPRODUCING.md) · [Aggregate contrasts](results/confirmation/aggregate_contrasts.json) · [Components](results/confirmation/components.json)
+
+## Original study brief
+
 Two agents could make the same number of tool calls and earn the same score. One might alternate between small edits and checks throughout a run. The other might spend most of its budget exploring, make a single large change, then check everything at once. A third agent might resemble the first in its opening moves and the second in how it finishes. Which of these similarities would help us predict what happens on a new task?
 
 Build an empirical atlas of how models work across public agent trajectories. Discover which patterns recur, which belong to the task or interface, and which disappear under fair comparisons. **Leave the central empirical finding open.** A stable pair of behavioral neighbors, a reversal between domains, and a convincing explanation for why an apparent model difference vanishes are all worthwhile outcomes. These are possibilities to investigate, not reported findings.
